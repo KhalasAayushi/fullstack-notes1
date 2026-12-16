@@ -44,4 +44,4 @@ jobs:
             export DOCKERHUB_USERNAME=${{ secrets.DOCKERHUB_USERNAME }}
             docker compose pull
             docker compose up -d
-Committing this file starts the pipeline.
+
