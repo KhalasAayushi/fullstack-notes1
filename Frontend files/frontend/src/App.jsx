@@ -16,7 +16,7 @@ export default function App() {
   };
   return (
     <div style={{ maxWidth: 480, margin: "auto" }}>
-      <h1>Notes App (React + Node + MongoDB)</h1>
+      <h1>Notes App (React + Node + MongoDB)by me </h1>
       <input
         value={text}
         onChange={(e) => setText(e.target.value)}
